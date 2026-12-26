@@ -1,0 +1,20 @@
+@import "@ui-sdk/core/layer.css";
+@import "../design-system/bundle.css";
+
+html {
+  background: var(--background);
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+[data-slot="tooltip-content"] {
+  padding: 4px 10px;
+  border-radius: var(--radius);
+  background: var(--popover);
+  color: var(--popover-foreground);
+  font: 400 12px/18px var(--font-mono);
+  white-space: nowrap;
+}
