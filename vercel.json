@@ -6,14 +6,14 @@
   "outputDirectory": "dist",
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "(?:www\\.magnusottosson\\.com|(?:www\\.)?magnusottosson\\.se)"
         }
       ],
-      "destination": "https://magnusottosson.com/:path*",
+      "destination": "https://magnusottosson.com/$1",
       "permanent": true
     },
     {
