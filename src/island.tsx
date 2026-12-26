@@ -8,9 +8,7 @@ interface IslandProps {
 }
 
 export function Island({ name, id }: IslandProps) {
-  const render = ISLANDS[name];
-  if (!render) throw new RangeError(`Unknown island "${name}"`);
-  const html = renderToString(render(), { identifierPrefix: id });
+  const html = renderToString(ISLANDS[name](), { identifierPrefix: id });
   return (
     <div
       data-island={name}

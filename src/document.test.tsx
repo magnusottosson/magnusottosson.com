@@ -25,12 +25,13 @@ test("no element id is used twice", () => {
 });
 
 test("the page loads nothing from other sites", () => {
-  const external = html.match(/(?:src|href)="https?:[^"]+"/g) ?? [];
-  const resources = external.filter((attribute) =>
-    /^src|href="https?:[^"]+\.(?:css|js|woff2)"/.test(attribute),
+  const outsideSources = html.match(/\ssrc="(?:https?:)?\/\/[^"]+"/g) ?? [];
+  const outsideLinks = (html.match(/<link [^>]+>/g) ?? []).filter(
+    (link) =>
+      /href="(?:https?:)?\/\//.test(link) && !link.includes("canonical"),
   );
 
-  expect(resources).toEqual([]);
+  expect([...outsideSources, ...outsideLinks]).toEqual([]);
 });
 
 test("the client script only loads after the first input", () => {
