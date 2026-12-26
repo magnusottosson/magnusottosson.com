@@ -106,14 +106,14 @@
  .mo-time .mo-heading{text-align:left}
  .mo-timeline>li{display:block;padding:0 0 36px 28px}
  .mo-timeline>li::before{left:4px;top:0;bottom:0}
- .mo-timeline>li::after{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:50%;background:var(--muted-foreground);box-shadow:0 0 0 4px var(--background)}
+ .mo-timeline>li::after{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:50%;background:var(--muted-foreground);box-shadow:0 0 0 4px var(--background)}
  .mo-timeline>.is-now::after{background:var(--purple)}
- .mo-timeline>li:first-child::before{top:13px}
+ .mo-timeline>li:first-child::before{top:10px}
  .mo-timeline>li:last-child{padding-bottom:72px}
- .mo-timeline>li:last-child::before{bottom:auto;height:13px}
- .mo-timeline__date{display:block;font-size:13px;line-height:26px;padding:0;background:none;justify-self:start}
+ .mo-timeline>li:last-child::before{bottom:auto;height:10px}
+ .mo-timeline__date{display:block;font-size:13px;line-height:20px;padding:0;background:none;justify-self:start}
  .is-now .mo-timeline__date{background:none;color:var(--purple)}
- .mo-timeline>li .mo-timeline__entry,.mo-timeline>li:nth-child(even) .mo-timeline__entry{text-align:left;padding-top:4px}
+ .mo-timeline>li .mo-timeline__entry,.mo-timeline>li:nth-child(even) .mo-timeline__entry{text-align:left;padding-top:0}
  .mo-timeline__text{text-wrap:pretty}
  .mo-time .mo-timeline{margin-top:36px}
  .mo-split{display:block;padding-block:36px 96px}
