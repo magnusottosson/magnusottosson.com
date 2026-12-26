@@ -109,6 +109,7 @@
  .mo-timeline>li:last-child::before{bottom:28px}
  .mo-timeline__date{display:inline-block;margin-left:-30px}
  .mo-timeline>li .mo-timeline__entry,.mo-timeline>li:nth-child(even) .mo-timeline__entry{text-align:left;padding-top:12px}
+ .mo-timeline__text{text-wrap:pretty}
  .mo-time .mo-timeline{margin-top:44px}
  .mo-split{display:block;padding-block:36px 96px}
  .mo-split::before{display:none}
