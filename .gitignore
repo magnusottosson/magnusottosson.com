@@ -1,11 +1,5 @@
-# Next.js
-.next/
-
-# Dependency directories
 node_modules/
-
-# Build output
-out/
-
-# Edit settings
-.idea/
+dist/
+.vercel/
+.env*
+.claude/worktrees/

@@ -1,0 +1,12 @@
+.agents/
+.claude/
+design-system/
+src/location-map/map.svg
+skills-lock.json
+AGENTS.md
+CLAUDE.md
+CODING_STANDARDS.md
+CHANGELOG.md
+.release-please-manifest.json
+dist/
+node_modules/
