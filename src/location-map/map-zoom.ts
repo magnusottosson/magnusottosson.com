@@ -72,7 +72,10 @@ function watchPinch(
     if (pointers.size !== 2 || !startDistance) return;
     handlers.onPinch(distance() / startDistance);
   };
-  const onEnd = (event: PointerEvent) => pointers.delete(event.pointerId);
+  const onEnd = (event: PointerEvent) => {
+    pointers.delete(event.pointerId);
+    startDistance = 0;
+  };
   view.addEventListener("pointerdown", onDown, { signal });
   view.addEventListener("pointermove", onMove, { signal });
   for (const type of ["pointerup", "pointercancel", "pointerleave"] as const) {
