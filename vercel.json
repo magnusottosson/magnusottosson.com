@@ -6,6 +6,17 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "(?:www\\.magnusottosson\\.com|(?:www\\.)?magnusottosson\\.se)"
+        }
+      ],
+      "destination": "https://magnusottosson.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/static/resume/magnus-ottosson.pdf",
       "destination": "/magnus-ottosson.pdf",
       "permanent": true
