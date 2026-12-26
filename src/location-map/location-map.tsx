@@ -28,9 +28,7 @@ export function LocationMap() {
       </div>
       <div className="mo-map__foot">
         <div className="mo-wrap">
-          <span>Magnus Ottosson AB</span>
           <Island name="map-controls" id="map-controls" />
-          <span>EOF</span>
         </div>
       </div>
     </footer>

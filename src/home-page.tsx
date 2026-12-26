@@ -89,7 +89,6 @@ export function HomePage() {
     <div className="mo">
       <div className="mo-glow mo-hero-glow" />
       <div className="mo-wrap" id="top">
-        <div className="mo-top mo-label">~/magnusottosson</div>
         <header className="mo-hero">
           <Title />
           <p className="mo-intro">{INTRODUCTION}</p>
