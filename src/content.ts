@@ -22,6 +22,12 @@ export const TIMELINE: TimelineEntry[] = [
     isCurrent: true,
   },
   {
+    dates: "2024–",
+    name: "Gazzosa Capital",
+    role: "Founder",
+    sentence: "I run a family office that invests for the long run.",
+  },
+  {
     dates: "2023–24",
     name: "Volvo CE",
     role: "Senior software developer",
