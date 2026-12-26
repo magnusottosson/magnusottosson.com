@@ -12,7 +12,7 @@
     "format:check": "bun fmt --no-script --check",
     "typecheck": "bun check --no-script",
     "verify": "bun run typecheck && bun run lint && bun run format:check && bun test",
-    "prepare": "git config core.hooksPath .githooks"
+    "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
     "@ui-sdk/core": "0.1.0-beta.26",
