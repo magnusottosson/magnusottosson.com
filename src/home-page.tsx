@@ -22,9 +22,16 @@ function Title() {
   );
 }
 
+const OPEN_ENDED = "–";
+
+function entryClassName(entry: TimelineEntry) {
+  if (entry.isCurrent) return "is-now";
+  return entry.dates.endsWith(OPEN_ENDED) ? "is-ongoing" : undefined;
+}
+
 function TimelineItem({ entry }: { entry: TimelineEntry }) {
   return (
-    <li className={entry.isCurrent ? "is-now" : undefined}>
+    <li className={entryClassName(entry)}>
       <span className="mo-timeline__date">{entry.dates}</span>
       <div className="mo-timeline__entry">
         <h3 className="mo-item">{entry.name}</h3>

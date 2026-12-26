@@ -7,6 +7,7 @@ const count = (pattern: RegExp) => html.match(pattern)?.length ?? 0;
 test("the page has one h1 and one current job", () => {
   expect(count(/<h1[ >]/g)).toBe(1);
   expect(count(/class="is-now"/g)).toBe(1);
+  expect(count(/class="is-ongoing"/g)).toBe(1);
 });
 
 test("the source message comes right after the doctype", () => {
